@@ -49,14 +49,14 @@ Before you begin, ensure you have:
 ## How to set up:
 - Create a `.env` file in the `server` directory:
     # Database
-    MONGO_DB_URL="mongodb+srv://marina:L4AZ0KcESie31Uyq@movenmuse.3s5x6fi.mongodb.net/?retryWrites=true&w=majority&appName=MoveNMuse"
+    MONGO_DB_URL="your MongoDB connection string"
     PORT=5001
 
     CORS_ORIGIN1=http://localhost:5173
     CORS_ORIGIN2=
     CORS_ORIGIN3=
 
-    JWT_SECRET=mQ3Vx6pQvLz3GgHUL1bOEWkRWzXyzRwIjsfHEErS+ZA=
+    JWT_SECRET=<a random secret>
 
 
 ## How to run locally:
